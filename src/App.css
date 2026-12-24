@@ -1,75 +1,163 @@
+/* Page Background & Font */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f4f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+}
+
+/* Main Centered Card Container */
 .App {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Headings */
+h1 {
+  color: #0f172a;
+  font-size: 28px;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h2 {
+  color: #475569;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 20px;
+  margin-bottom: 5px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+h3 {
+  color: #334155;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-top: 25px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Balance Highlight */
+.App > div > h1 {
+  font-size: 38px;
+  color: #1976D2;
+  margin: 5px 0 20px 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+/* Modern Rounded Table */
 table {
-  width: 80%;
-  margin: 30px auto;
+  width: 100%;
+  margin: 20px auto 25px auto;
   border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
 th {
-  background-color: #1976D2;
+  background: linear-gradient(135deg, #1976D2, #1565C0);
   color: white;
-  padding: 10px;
+  padding: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
 }
 
 td {
-  padding: 10px;
-  border: 1px solid #90CAF9;
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 15px;
+}
+
+tr:last-child td {
+  border-bottom: none;
 }
 
 tr:nth-child(even) {
-  background-color: #E3F2FD;
+  background-color: #f8fafc;
 }
 
 tr:hover {
-  background-color: #BBDEFB;
+  background-color: #eff6ff;
+  transition: background-color 0.2s ease;
 }
 
+/* Form Styling */
+form {
+  background-color: #f8fafc;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  max-width: 360px;
+  margin: 15px auto;
+}
+
+label {
+  display: inline-block;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+input, select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #1e293b;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #1976D2;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.15);
+}
+
+/* Buttons */
 button {
-  background-color: #1976D2;
+  background: linear-gradient(135deg, #1976D2, #1565C0);
   color: white;
   border: none;
-  padding: 8px 15px;
-  border-radius: 4px;
+  padding: 10px 20px;
+  margin: 6px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
+  box-shadow: 0 3px 8px rgba(25, 118, 210, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s ease;
 }
 
 button:hover {
-  background-color: #1565C0;
+  background: linear-gradient(135deg, #1565C0, #0d47a1);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(25, 118, 210, 0.35);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Delete Button Inside Table */
+td button {
+  padding: 6px 12px;
+  font-size: 13px;
+  margin: 0;
+  box-shadow: 0 2px 6px rgba(211, 47, 47, 0.25);
+}
+
+td button:hover {
+  background: #b71c1c !important;
+  box-shadow: 0 4px 10px rgba(211, 47, 47, 0.35);
 }
